@@ -1,0 +1,23 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Env
+.env
+.env.local
+*.env
+
+# Logs
+logs/
+*.log
+
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# Upload folders
+uploads/
+
+# System
+.DS_Store
